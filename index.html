@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="N1les — Frontend and Backend Developer. Python, JavaScript, TypeScript.">
+    <title>N1les | Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">N<span>1</span>les</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Noise Overlay -->
+    <div class="noise"></div>
+    
+    <!-- Animated Mesh Gradient -->
+    <div class="mesh-gradient"></div>
+    
+    <!-- Animated Lines -->
+    <svg class="bg-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <line x1="0" y1="0" x2="100" y2="100" class="line line-1"/>
+        <line x1="100" y1="0" x2="0" y2="100" class="line line-2"/>
+        <line x1="50" y1="0" x2="50" y2="100" class="line line-3"/>
+    </svg>
+    
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Spotlight Cursor -->
+    <div class="spotlight" id="spotlight"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">&lt;N<span class="gold">1</span>les/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about"><span data-text="О себе">О себе</span></a></li>
+                <li><a href="#skills"><span data-text="Навыки">Навыки</span></a></li>
+                <li><a href="#projects"><span data-text="Проекты">Проекты</span></a></li>
+                <li><a href="#contacts"><span data-text="Контакты">Контакты</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="about">
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <div class="hero-badge-dot"></div>
+                <span>Available for work</span>
+            </div>
+            
+            <div class="hero-title-wrapper animate-on-scroll" data-delay="100">
+                <h1 class="hero-title glitch" data-text="N1les">
+                    <span class="char" style="--i:0">N</span><span class="char gold" style="--i:1">1</span><span class="char" style="--i:2">l</span><span class="char" style="--i:3">e</span><span class="char" style="--i:4">s</span>
+                </h1>
+            </div>
+            
+            <div class="hero-role-wrapper animate-on-scroll" data-delay="200">
+                <div class="hero-role-line"></div>
+                <p class="hero-role">
+                    <span class="typing-text"></span>
+                    <span class="cursor">_</span>
+                </p>
+                <div class="hero-role-line"></div>
+            </div>
+            
+            <p class="hero-description animate-on-scroll" data-delay="300">
+                Создаю <span class="highlight-animated">цифровые решения</span>, которые работают безупречно.
+                <br>Чистый код. Элегантная архитектура. Внимание к деталям.
+            </p>
+            
+            <div class="hero-stats animate-on-scroll" data-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">Проектов</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Года опыта</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Технологий</span>
+                </div>
+            </div>
+            
+            <div class="hero-cta animate-on-scroll" data-delay="500">
+                <a href="#contacts" class="btn-primary">
+                    <span>Связаться</span>
+                    <div class="btn-shine"></div>
+                </a>
+                <a href="#projects" class="btn-secondary">
+                    <span>Смотреть работы</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+        
+        <!-- Decorative Elements -->
+        <div class="hero-decoration hero-decoration-1"></div>
+        <div class="hero-decoration hero-decoration-2"></div>
+    </header>
+
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">// 01. Мой стек</span>
+                <h2 class="section-title">
+                    <span class="title-word">Навыки</span>
+                </h2>
+                <p class="section-desc">Технологии, с которыми я работаю каждый день</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll" data-delay="0">
+                    <div class="skill-card-border"></div>
+                    <div class="skill-card-content">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Backend разработка, API, автоматизация, боты</p>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="90"></div>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll" data-delay="100">
+                    <div class="skill-card-border"></div>
+                    <div class="skill-card-content">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                <path d="M6 8l4 4-4 4"/>
+                                <path d="M12 16h6"/>
+                            </svg>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Интерактивность, динамика, современный ES6+</p>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="85"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll" data-delay="200">
+                    <div class="skill-card-border"></div>
+                    <div class="skill-card-content">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M16 18l6-6-6-6"/>
+                                <path d="M8 6l-6 6 6 6"/>
+                            </svg>
+                        </div>
+                        <h3>TypeScript</h3>
+                        <p>Типизация, надёжность, масштабируемость</p>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="80"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll" data-delay="300">
+                    <div class="skill-card-border"></div>
+                    <div class="skill-card-content">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16v16H4z"/>
+                                <path d="M4 9h16"/>
+                                <path d="M9 4v16"/>
+                            </svg>
+                        </div>
+                        <h3>HTML & CSS</h3>
+                        <p>Вёрстка, анимации, адаптивный дизайн</p>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="95"></div>
+                        </div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">// 02. Мои работы</span>
+                <h2 class="section-title">
+                    <span class="title-word">Проекты</span>
+                </h2>
+                <p class="section-desc">Избранные проекты, которыми я горжусь</p>
+            </div>
+            <div class="projects-showcase">
+                <article class="project-card-large animate-on-scroll">
+                    <div class="project-card-image">
+                        <div class="project-image-placeholder">
+                            <span>01</span>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-card-info">
+                        <div class="project-meta">
+                            <span class="project-year">2024</span>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                        <h3>Название проекта</h3>
+                        <p>Краткое описание проекта. Какие задачи решает и какие технологии использованы в разработке.</p>
+                        <a href="#" class="project-link-btn">
+                            <span>Смотреть проект</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                
+                <div class="projects-grid-small">
+                    <article class="project-card-small animate-on-scroll" data-delay="100">
+                        <div class="project-number">02</div>
+                        <h3>Название проекта</h3>
+                        <p>Описание проекта и технологии.</p>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <a href="#" class="project-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            </svg>
+                        </a>
+                    </article>
+                    <article class="project-card-small animate-on-scroll" data-delay="200">
+                        <div class="project-number">03</div>
+                        <h3>Название проекта</h3>
+                        <p>Описание проекта и технологии.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>TypeScript</span>
+                        </div>
+                        <a href="#" class="project-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            </svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="contacts-content">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-label">// 03. Связаться</span>
+                    <h2 class="section-title section-title-large">
+                        <span class="title-word">Давайте</span>
+                        <span class="title-word gold">работать</span>
+                        <span class="title-word">вместе</span>
+                    </h2>
+                    <p class="section-desc">Открыт для интересных проектов и сотрудничества</p>
+                </div>
+                
+                <div class="contacts-links animate-on-scroll" data-delay="200">
+                    <a href="https://t.me/" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-card-bg"></div>
+                        <div class="contact-card-content">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                            <div class="contact-info">
+                                <span class="contact-name">Telegram</span>
+                                <span class="contact-handle">@n1les</span>
+                            </div>
+                        </div>
+                        <div class="contact-card-shine"></div>
+                    </a>
+                    <a href="https://discord.com/" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-card-bg"></div>
+                        <div class="contact-card-content">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+                            </svg>
+                            <div class="contact-info">
+                                <span class="contact-name">Discord</span>
+                                <span class="contact-handle">n1les</span>
+                            </div>
+                        </div>
+                        <div class="contact-card-shine"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-logo">&lt;N<span class="gold">1</span>les/&gt;</p>
+                    <p class="footer-tagline">Building digital excellence</p>
+                </div>
+                <div class="footer-right">
+                    <p class="footer-copy">&copy; 2026 — Designed & Built by N1les</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Preloader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('loaded');
+                document.body.classList.add('loaded');
+                initAnimations();
+            }, 1500);
+        });
+
+        // Initialize all animations
+        function initAnimations() {
+            // Typing Effect
+            const typingText = document.querySelector('.typing-text');
+            const roles = ['Frontend Developer', 'Backend Developer', 'Full-Stack Developer', 'Problem Solver'];
+            let roleIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+            
+            function typeEffect() {
+                const currentRole = roles[roleIndex];
+                
+                if (isDeleting) {
+                    typingText.textContent = currentRole.substring(0, charIndex - 1);
+                    charIndex--;
+                } else {
+                    typingText.textContent = currentRole.substring(0, charIndex + 1);
+                    charIndex++;
+                }
+                
+                let typeSpeed = isDeleting ? 30 : 80;
+                
+                if (!isDeleting && charIndex === currentRole.length) {
+                    typeSpeed = 2500;
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    roleIndex = (roleIndex + 1) % roles.length;
+                    typeSpeed = 500;
+                }
+                
+                setTimeout(typeEffect, typeSpeed);
+            }
+            typeEffect();
+
+            // Particle System
+            const particlesContainer = document.getElementById('particles');
+            for (let i = 0; i < 80; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 8 + 's';
+                particle.style.animationDuration = (Math.random() * 15 + 15) + 's';
+                particle.style.width = (Math.random() * 3 + 1) + 'px';
+                particle.style.height = particle.style.width;
+                particlesContainer.appendChild(particle);
+            }
+
+            // Counter Animation
+            const counters = document.querySelectorAll('.stat-number');
+            let countersAnimated = false;
+            
+            const animateCounters = () => {
+                if (countersAnimated) return;
+                countersAnimated = true;
+                
+                counters.forEach(counter => {
+                    const target = parseInt(counter.dataset.target);
+                    const duration = 2000;
+                    const start = performance.now();
+                    
+                    const updateCounter = (currentTime) => {
+                        const elapsed = currentTime - start;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const easeOut = 1 - Math.pow(1 - progress, 3);
+                        const current = Math.floor(easeOut * target);
+                        
+                        counter.textContent = current + '+';
+                        
+                        if (progress < 1) {
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target + '+';
+                        }
+                    };
+                    
+                    requestAnimationFrame(updateCounter);
+                });
+            };
+
+            // Scroll Animations
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const delay = entry.target.dataset.delay || 0;
+                        setTimeout(() => {
+                            entry.target.classList.add('visible');
+                        }, parseInt(delay));
+                        
+                        // Animate counters when stats visible
+                        if (entry.target.classList.contains('hero-stats')) {
+                            setTimeout(animateCounters, 500);
+                        }
+                        
+                        // Animate skill bars
+                        if (entry.target.classList.contains('skill-card')) {
+                            setTimeout(() => {
+                                const bar = entry.target.querySelector('.skill-bar-fill');
+                                if (bar) bar.style.width = bar.dataset.width + '%';
+                            }, 300);
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+        }
+
+        // Spotlight Cursor Effect
+        const spotlight = document.getElementById('spotlight');
+        let mouseX = 0, mouseY = 0;
+        let spotlightX = 0, spotlightY = 0;
+        
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+        
+        function animateSpotlight() {
+            spotlightX += (mouseX - spotlightX) * 0.08;
+            spotlightY += (mouseY - spotlightY) * 0.08;
+            spotlight.style.left = spotlightX + 'px';
+            spotlight.style.top = spotlightY + 'px';
+            requestAnimationFrame(animateSpotlight);
+        }
+        animateSpotlight();
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            if (currentScroll > lastScroll && currentScroll > 500) {
+                navbar.classList.add('hidden');
+            } else {
+                navbar.classList.remove('hidden');
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Parallax effect for decorations
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            document.querySelectorAll('.hero-decoration').forEach((el, i) => {
+                const speed = (i + 1) * 0.15;
+                el.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.02}deg)`;
+            });
+        });
+
+        // Glitch effect on hover
+        const glitchTitle = document.querySelector('.glitch');
+        if (glitchTitle) {
+            glitchTitle.addEventListener('mouseenter', () => {
+                glitchTitle.classList.add('glitch-active');
+            });
+            glitchTitle.addEventListener('mouseleave', () => {
+                glitchTitle.classList.remove('glitch-active');
+            });
+        }
+    </script>
+</body>
+</html>
